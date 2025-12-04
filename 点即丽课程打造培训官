@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>隐私政策 | 点即丽课程打造培训官 GPT</title>
+  <meta name="description" content="本页面为“点即丽课程打造培训官”自建 GPT 服务的隐私政策（适用于提交 GPT 商店）。">
+  <style>
+    :root {
+      --fg:#111827;
+      --muted:#6b7280;
+      --brand:#2563eb;
+      --bg:#ffffff;
+      --card:#ffffff;
+      --line:#e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC",
+        "Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",Arial,"Noto Sans CJK SC",sans-serif;
+      background:var(--bg);
+      color:var(--fg);
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 32px 20px;
+    }
+    .card {
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:32px;
+      box-shadow:0 6px 20px rgba(0,0,0,.04);
+    }
+    h1 {
+      margin:0 0 8px;
+      font-size:28px;
+      line-height:1.2;
+    }
+    .meta {
+      color:var(--muted);
+      margin-bottom:24px;
+      font-size:14px;
+    }
+    h2 {
+      margin-top:28px;
+      font-size:20px;
+    }
+    p, li {
+      line-height:1.8;
+      font-size:15px;
+    }
+    a {
+      color:var(--brand);
+      text-decoration:none;
+    }
+    a:hover { text-decoration:underline; }
+    .hr {
+      height:1px;
+      background:var(--line);
+      margin:18px 0;
+    }
+    .badge {
+      display:inline-block;
+      border:1px solid var(--line);
+      border-radius:999px;
+      padding:4px 10px;
+      font-size:12px;
+      color:var(--muted);
+      margin-left:8px;
+    }
+    .footer {
+      margin-top:28px;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .grid {
+      display:grid;
+      grid-template-columns: 1fr;
+      gap:10px;
+    }
+    @media (min-width: 720px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <h1>隐私政策 <span class="badge">点即丽课程打造培训官 GPT</span></h1>
+      <div class="meta">
+        最后更新日期：2025 年 12 月 04 日 ｜ Last updated: 2025-12-04
+      </div>
+
+      <p>本隐私政策适用于您使用“点即丽课程打造培训官”自建 GPT 服务（以下简称“本服务”）时所产生的数据处理活动。请您在使用前仔细阅读并充分理解本政策的全部内容。</p>
+
+      <div class="hr"></div>
+
+      <h2>一、基本信息</h2>
+      <div class="grid">
+        <div>
+          <p><strong>服务名称：</strong>点即丽课程打造培训官（自建 GPT）</p>
+          <p><strong>运营主体（数据控制方）：</strong>点即丽集团</p>
+        </div>
+        <div>
+          <p><strong>适用对象：</strong>使用本 GPT 服务的所有用户</p>
+          <p><strong>联系邮箱：</strong><a href="mailto:848995308@qq.com">848995308@qq.com</a></p>
+        </div>
+      </div>
+
+      <h2>二、我们收集与处理的信息</h2>
+      <p>在您使用本服务的过程中，我们可能处理以下类别的信息：</p>
+      <ul>
+        <li><strong>对话内容：</strong>您在与本服务交互时输入的文字内容（包括问题、描述、指令等）。</li>
+        <li><strong>使用情况信息：</strong>为改进服务所需的基础技术信息（如交互时间、基础性能与稳定性指标），但不包括可直接识别您个人身份的敏感数据。</li>
+        <li><strong>不主动收集的信息：</strong>我们不会主动要求或刻意收集您的姓名、身份证号、详细住址、银行卡号等高度敏感的个人身份信息。请您避免在对话中输入此类信息。</li>
+      </ul>
+
+      <h2>三、信息处理目的与法律基础</h2>
+      <p>我们处理上述信息的目的包括：</p>
+      <ul>
+        <li><strong>提供与维护服务：</strong>用于理解您的输入并生成课程设计、培训建议等相关回复，以实现“点即丽课程打造培训官”的核心功能。</li>
+        <li><strong>改进与优化服务：</strong>用于分析典型使用场景、提升回复质量与交互体验、改进课程结构建议与培训流程设计。</li>
+        <li><strong>安全与合规：</strong>用于保障服务安全稳定运行，防止滥用、攻击或其他违法违规使用行为，并依据适用法律法规进行必要的合规性处理。</li>
+      </ul>
+      <p>上述处理基于您对本服务的知情使用、合同履行需要、合理商业利益以及相关法律要求。</p>
+
+      <h2>四、第三方平台与 OpenAI 政策</h2>
+      <p>本服务构建并运行于 OpenAI 提供的技术与基础设施之上。您在使用本服务时输入的内容，可能同时受 OpenAI 的隐私政策与服务条款约束。建议您同时阅读并了解：</p>
+      <p>
+        <a href="https://openai.com/policies/privacy-policy" target="_blank" rel="noopener">
+          OpenAI 隐私政策（Privacy Policy）
+        </a>
+      </p>
+
+      <h2>五、数据存储、安全与保留期限</h2>
+      <ul>
+        <li><strong>存储方式：</strong>本服务本身不额外搭建独立数据库长期保存您的对话内容，相关数据主要在 OpenAI 及其基础设施中按其政策进行处理。</li>
+        <li><strong>安全措施：</strong>我们依托平台提供的加密、访问控制与安全审计等措施，力求在现有技术条件下降低数据被未经授权访问、使用或泄露的风险。</li>
+        <li><strong>保留期限：</strong>我们仅在实现本政策所述目的或法律法规要求的必要期间内保留相关数据，超出期限后将按照平台能力进行删除或匿名化处理。</li>
+      </ul>
+
+      <h2>六、信息共享、转移与披露</h2>
+      <p>我们不会向无关第三方出售或出租您的个人信息。仅在以下情形下，可能共享或披露相关数据：</p>
+      <ul>
+        <li>为遵守适用法律法规、司法机关或监管机构的合法要求；</li>
+        <li>在法律允许范围内，为维护您或公众的人身与财产安全所必需；</li>
+        <li>在合并、分立、重组、资产转让或破产清算等情形下，如涉及个人信息处理主体变更，我们将要求继受方继续受本政策约束，或重新征得您的授权同意（如适用）。</li>
+      </ul>
+
+      <h2>七、您的权利</h2>
+      <p>在适用法律允许的范围内，您对与自身相关的数据通常享有以下权利：</p>
+      <ul>
+        <li>查询与访问权；</li>
+        <li>更正与补充权；</li>
+        <li>删除或请求限制处理权（在法律允许的前提下）；</li>
+        <li>撤回同意（如处理基于您事先授权）；</li>
+        <li>在部分司法管辖区内的可携带权等。</li>
+      </ul>
+      <p>您可以通过本政策“联系方式”中提供的邮箱与我们联系，以行使上述权利。我们将在合理时间内予以答复。</p>
+
+      <h2>八、未成年人保护</h2>
+      <p>本服务主要面向具有完全民事行为能力的用户。若您为未成年人，请在监护人陪同或明示同意下使用本服务，并避免输入任何可识别您或他人真实身份的信息。我们不会主动识别或针对未成年人进行个人信息处理。</p>
+
+      <h2>九、政策更新</h2>
+      <p>为了适应业务发展与法律环境的变化，我们可能适时修订本隐私政策。更新后的版本将在本页面或其他适当位置对外公布，并自公布之日起生效。我们建议您定期查阅本页面以了解最新版本。</p>
+
+      <h2>十、联系方式</h2>
+      <p>如您对本隐私政策或与本服务相关的数据处理问题有任何疑问、意见或投诉，您可以通过以下方式与我们联系：</p>
+      <ul>
+        <li><strong>运营主体：</strong>点即丽集团</li>
+        <li><strong>联系邮箱：</strong><a href="mailto:848995308@qq.com">848995308@qq.com</a></li>
+      </ul>
+
+      <div class="hr"></div>
+      <p class="footer">
+        © 2025 点即丽课程打造培训官 GPT｜本页面用于向用户透明说明隐私与数据处理规则。
+      </p>
+    </div>
+  </div>
+</body>
+</html>
